@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:5000
+
+### 1. Verificar se a API está no ar
+GET {{baseUrl}}/
+
+### 2. Listar todos os livros (RF-02)
+GET {{baseUrl}}/api/books
+
+### 3. Cadastrar um novo livro (RF-01)
+POST {{baseUrl}}/api/books
+Content-Type: application/json
+
+{
+  "title": "Arquitetura Limpa",
+  "author": "Robert C. Martin",
+  "isbn": "978-85-508-0460-6",
+  "totalCopies": 3
+}
+
+### 4. Testar erro de validação (RN-02 / RN-03 → 400 ProblemDetails)
+POST {{baseUrl}}/api/books
+Content-Type: application/json
+
+{
+  "title": "",
+  "author": "Autor",
+  "isbn": "123",
+  "totalCopies": 0
+}
+
+### 5. Buscar livro por ID (substitua pelo ID retornado no passo 2 ou 3)
+GET {{baseUrl}}/api/books/00000000-0000-0000-0000-000000000000
+
+### 6. Atualizar livro (RF-04)
+PUT {{baseUrl}}/api/books/00000000-0000-0000-0000-000000000000
+Content-Type: application/json
+
+{
+  "title": "Arquitetura Limpa (2ª Edição)",
+  "author": "Robert C. Martin",
+  "isbn": "978-85-508-0460-6",
+  "totalCopies": 5
+}
+
+### 7. Remover livro (RF-05)
+DELETE {{baseUrl}}/api/books/00000000-0000-0000-0000-000000000000
