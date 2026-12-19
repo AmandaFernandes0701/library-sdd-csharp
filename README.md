@@ -1,11 +1,5 @@
 # Biblioteca CPE — Guia prático de SDD (Spec-Driven Development) em C#
 
-> Projeto educacional da **CPE Jr** feito para ensinar **Spec-Driven Development (SDD)** com IA de
-> forma direta, sem distrações. Não há frontend nem banco de dados externo: o foco está no
-> **fluxo de trabalho**, nos **templates de especificação** e em **como guiar a IA** com contexto limpo.
-
----
-
 ## 🎯 Objetivo deste repositório
 
 Servir como **exemplo real e reutilizável** de como trabalhar com IA em engenharia de software —
